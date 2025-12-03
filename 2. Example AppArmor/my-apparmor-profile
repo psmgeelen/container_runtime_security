@@ -1,0 +1,11 @@
+profile my-apparmor-profile flags=(attach_disconnected) {
+
+  # Allow executing /bin/sh
+  /bin/sh ix,
+
+  # Allow read/write in /tmp
+  #/tmp/** rw,
+
+  # Allow read/write to /dev/null
+  /dev/null rw,
+}
